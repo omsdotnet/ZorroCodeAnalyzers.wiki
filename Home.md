@@ -1,7 +1,7 @@
 Welcome to the ZorroCodeAnalyzers wiki!
-
-
-
+ 
+ 
+ 
 [[ZA0001]] - Feature namespaces must not overlap
 
 [[ZA0002]] - Domain namespaces must not overlap with Application and Infrastructure
